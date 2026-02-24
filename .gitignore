@@ -1,0 +1,14 @@
+# Credentials and Local Data
+.env
+database_dump.txt
+gaiel_layer_v2.zip
+scenarios.json
+
+# Python Environment
+venv/
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+.idea/
